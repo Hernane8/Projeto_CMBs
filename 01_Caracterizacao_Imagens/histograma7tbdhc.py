@@ -26,7 +26,7 @@ from pathlib import Path
 # └── BD/
 #
 BASE_DIR = Path(
-    "/content/drive/MyDrive/Documentos ICs_(Hernane)/3° IC/Imagens_Histograma"
+    ""
 )
 
 # As imagens estão diretamente dentro de BASE_DIR,

@@ -1,7 +1,7 @@
 
 from pathlib import Path
 
-pasta_documentos = Path("/content/drive/MyDrive/Documentos ICs_(Hernane)")
+pasta_documentos = Path("")
 
 print("Pasta encontrada:", pasta_documentos.exists())
 
@@ -32,7 +32,7 @@ drive.mount('/content/drive')
 
 # Caminho do arquivo ZIP no Google Drive
 arquivo_zip = Path(
-    "/content/drive/MyDrive/Documentos ICs_(Hernane)/Imagens corregistradas.zip"
+    ""
 )
 
 # Diretório de destino no ambiente do Colab
@@ -52,11 +52,11 @@ from pathlib import Path
 
 # Caminho do ZIP atualizado no Google Drive
 arquivo_zip = Path(
-    "/content/drive/MyDrive/Documentos ICs_(Hernane)/Imagens corregistradas.zip"
+    ""
 )
 
 # Pasta de extração
-pasta_trabalho = Path("/content/Projeto_CMBs_v2")
+pasta_trabalho = Path("")
 
 # Verificar se o ZIP existe
 if not arquivo_zip.exists():
@@ -614,7 +614,7 @@ for paciente in pacientes:
 
 # Compactar todos os mapas em um ZIP
 arquivo_zip_labels = Path(
-    "/content/Projeto_CMBs_v2/Mapas_rotulos.zip"
+    ""
 )
 
 with zipfile.ZipFile(
@@ -636,7 +636,7 @@ print(f"Arquivo ZIP: {arquivo_zip_labels}")
 import shutil
 
 destino = Path(
-    "/content/drive/MyDrive/Documentos ICs_(Hernane)/Mapas_rotulos.zip"
+    ""
 )
 
 shutil.copy2(arquivo_zip_labels, destino)
@@ -2684,7 +2684,7 @@ from pathlib import Path
 # 1. Definir os diretórios do projeto
 # ------------------------------------------------------------
 
-PASTA_PROJETO = Path("/content/Projeto_CMBs_v2")
+PASTA_PROJETO = Path("")
 PASTA_IMAGENS = PASTA_PROJETO / "Imagens corregistradas"
 PASTA_ROTULOS = PASTA_PROJETO / "Mapas_rotulos"
 
@@ -3030,7 +3030,7 @@ from pathlib import Path
 # 1. Definir diretórios e pacientes
 # ------------------------------------------------------------
 
-PASTA_PROJETO = Path("/content/Projeto_CMBs_v2")
+PASTA_PROJETO = Path("")
 PASTA_IMAGENS = PASTA_PROJETO / "Imagens corregistradas"
 PASTA_ROTULOS = PASTA_PROJETO / "Mapas_rotulos"
 

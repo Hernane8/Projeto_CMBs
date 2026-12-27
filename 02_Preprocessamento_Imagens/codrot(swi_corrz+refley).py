@@ -2,7 +2,7 @@
 import zipfile
 from pathlib import Path
 
-arquivo_zip = Path("/content/Imagens_root(acaled+)v5Final.zip")
+arquivo_zip = Path("")
 
 print("Arquivo encontrado:", arquivo_zip.exists())
 
@@ -13,7 +13,7 @@ if arquivo_zip.exists():
 import zipfile
 from pathlib import Path
 
-pasta_trabalho = Path("/content/imagens_originais")
+pasta_trabalho = Path("")
 pasta_trabalho.mkdir(exist_ok=True)
 
 with zipfile.ZipFile(arquivo_zip, "r") as zip_ref:
@@ -459,11 +459,11 @@ import os
 
 # Pasta de origem
 pasta_origem = Path(
-    "/content/imagens_originais/Imagens_root(acaled+)v5Final"
+    ""
 )
 
 # Pasta de destino
-pasta_destino = Path("/content/imagens_corrigidas")
+pasta_destino = Path("")
 
 # Localizar arquivos
 arquivos_swi = list(pasta_origem.rglob("scaled_*.nii*"))
